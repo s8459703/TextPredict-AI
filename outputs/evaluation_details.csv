@@ -1,0 +1,721 @@
+Task,Algorithm,Input,Expected,Predictions,Top_1_Correct,Top_5_Correct,Rank,Response_Time_ms
+Autocomplete,Prefix Search,dec,decreases,"dec, decade, decadence, decadent, decades",False,False,0,2.9857000336050987
+Autocomplete,Prefix Search,unc,unconcerned,"uncalled, uncanny, uncap, uncas, uncaused",False,False,0,3.841100027784705
+Autocomplete,Prefix Search,ste,steps,"stead, steadfastly, steadied, steadier, steadily",False,False,0,2.8752998914569616
+Autocomplete,Prefix Search,inc,increased,"inc, inca, incalculable, incandescent, incantation",False,False,0,2.6781000196933746
+Autocomplete,Prefix Search,win,winked,"win, winced, winchell, winches, winchester",False,False,0,2.722300123423338
+Autocomplete,Prefix Search,con,convertible,"con, conan, conant, conant's, concave",False,False,0,3.2731001265347004
+Autocomplete,Prefix Search,aut,authorities,"authentic, authentically, authenticate, authenticated, authentication",False,False,0,4.041499923914671
+Autocomplete,Prefix Search,bla,blame,"blabbed, blaber, black, black's, blackberry",False,False,0,3.572199959307909
+Autocomplete,Prefix Search,act,actives,"act, acted, acth, acting, actinometer",False,False,0,3.2924998085945845
+Autocomplete,Prefix Search,adj,adjustments,"adjacent, adjectival, adjective, adjectives, adjoined",False,False,0,2.7574999257922173
+Autocomplete,Prefix Search,ref,referring,"ref, refashion, refectories, refer, referee",False,False,0,3.432199824601412
+Autocomplete,Prefix Search,cof,coffin,"cofactors, coffee, coffeecup, coffeepot, coffers",False,False,0,6.695699878036976
+Autocomplete,Prefix Search,nic,nickel,"nicaragua, niccolo, nice, nicely, nicer",False,False,0,2.6196998078376055
+Autocomplete,Prefix Search,moc,mocking,"moccasin, moccasins, mock, mocked, mockery",False,False,0,2.952400129288435
+Autocomplete,Prefix Search,cry,crying,"cry, crying, cryostat, crypt, cryptic",False,True,2,2.9821000061929226
+Autocomplete,Prefix Search,tur,turning,"turandot, turban, turbaned, turbinates, turbine",False,False,0,2.897599944844842
+Autocomplete,Prefix Search,tri,tribal,"tri, triad, trial, trials, triamcinolone",False,False,0,3.1981999054551125
+Autocomplete,Prefix Search,ele,elephants,"eleanor, eleazar, elec, elec's, elect",False,False,0,2.4543998297303915
+Autocomplete,Prefix Search,ven,venetian,"venable, vending, vendome, vendor, vendors",False,False,0,2.646500011906028
+Autocomplete,Prefix Search,per,perpetual,"per, peralta, perasso, perceive, perceived",False,False,0,3.064800053834915
+Autocomplete,Prefix Search,mea,measured,"mea, mead, meadow, meadows, meager",False,False,0,2.6731998659670353
+Autocomplete,Prefix Search,par,parkway,"par, parable, parables, parachute, parachutes",False,False,0,4.319899948313832
+Autocomplete,Prefix Search,ver,verse,"vera, veracious, veracity, veranda, verandah",False,False,0,3.475799923762679
+Autocomplete,Prefix Search,tou,touchdown,"touch, touchdown, touchdowns, touched, touches",False,True,2,2.0975000225007534
+Autocomplete,Prefix Search,mar,marvel,"mar, marathon, marauders, marble, marbleized",False,False,0,3.0912000220268965
+Autocomplete,Prefix Search,lev,leveling,"lev, levee, level, level's, leveled",False,False,0,2.840799978002906
+Autocomplete,Prefix Search,ita,italians,"italian, italians, italicized, italics, italo",False,True,2,3.582300152629614
+Autocomplete,Prefix Search,com,complaint,"com, comanche, comany's, comas, comb",False,False,0,4.15010005235672
+Autocomplete,Prefix Search,spe,spear,"spe, speak, speaker, speaker's, speakers",False,False,0,4.385600099340081
+Autocomplete,Prefix Search,app,applaud,"app, appalachian, appalachians, appalled, appalling",False,False,0,2.950799884274602
+Autocomplete,Prefix Search,pre,prescribed,"pre, preach, preached, preacher, preachers",False,False,0,2.828099997714162
+Autocomplete,Prefix Search,cha,charges,"cha, chablis, chabrier, chabrier's, chadroe",False,False,0,4.550200188532472
+Autocomplete,Prefix Search,mov,moving,"movable, move, moved, movement, movements",False,False,0,2.5448999367654324
+Autocomplete,Prefix Search,tra,train,"trabb, trace, traceable, traced, tracers",False,False,0,2.673499984666705
+Autocomplete,Prefix Search,veg,vegetable,"vegas, vegetable, vegetables, vegetarian, vegetation",False,True,2,2.7343998663127422
+Autocomplete,Prefix Search,evi,evils,"evicted, evidence, evidenced, evidences, evidencing",False,False,0,2.7175000868737698
+Autocomplete,Prefix Search,sch,schools,"schaack, schaefer, schaeffer, schaffner, schang",False,False,0,4.108400084078312
+Autocomplete,Prefix Search,hap,happily,"hap, hapgood, haphazard, haphazardly, hapless",False,False,0,2.833999926224351
+Autocomplete,Prefix Search,dis,disappear,"disabilities, disability, disable, disabled, disabling",False,False,0,3.900199895724654
+Autocomplete,Prefix Search,isl,islands,"islam, islam's, islamic, island, island's",False,False,0,3.001099918037653
+Autocomplete,Prefix Search,fau,faulkner,"faucet, faulkner, faulkner's, faulknerian, fault",False,True,2,2.659799996763468
+Autocomplete,Prefix Search,dra,drawer,"drab, draco, draft, drafted, draftee",False,False,0,3.1183999963104725
+Autocomplete,Prefix Search,kno,knocked,"knob, knobby, knobs, knock, knockdown",False,False,0,2.7662001084536314
+Autocomplete,Prefix Search,blo,bloomed,"bloat, bloated, blob, bloc, bloch",False,False,0,3.347099991515279
+Autocomplete,Prefix Search,com,common,"com, comanche, comany's, comas, comb",False,False,0,2.968700136989355
+Autocomplete,Prefix Search,con,conflicts,"con, conan, conant, conant's, concave",False,False,0,4.844099981710315
+Autocomplete,Prefix Search,cur,curse,"cur, curative, curator, curb, curbing",False,False,0,3.297399962320924
+Autocomplete,Prefix Search,bug,buggy,"bug, bugatti, bugeyed, bugged, buggers",False,False,0,5.009700078517199
+Autocomplete,Prefix Search,ern,ernie,"ernest, ernie, ernie's, ernst",False,True,2,2.727600047364831
+Autocomplete,Prefix Search,tou,touched,"touch, touchdown, touchdowns, touched, touches",False,True,4,4.205900011584163
+Autocomplete,Prefix Search,chr,christmas,"chris, chrissake, christ, christ's, christendom",False,False,0,2.8959999326616526
+Autocomplete,Prefix Search,ext,extremes,"extant, extempore, extemporize, extend, extended",False,False,0,6.489699939265847
+Autocomplete,Prefix Search,per,permit,"per, peralta, perasso, perceive, perceived",False,False,0,2.986400155350566
+Autocomplete,Prefix Search,epo,epoch,"epoch, epoxy",True,True,1,2.986100036650896
+Autocomplete,Prefix Search,pos,possessed,"pose, posed, poseidon, poses, poseur",False,False,0,2.9488999862223864
+Autocomplete,Prefix Search,inq,inquire,"inquest, inquire, inquired, inquirer, inquirers'",False,True,2,2.8139001224189997
+Autocomplete,Prefix Search,com,commit,"com, comanche, comany's, comas, comb",False,False,0,2.899999963119626
+Autocomplete,Prefix Search,com,compliance,"com, comanche, comany's, comas, comb",False,False,0,3.0321998056024313
+Autocomplete,Prefix Search,hea,headlights,"head, headache, headaches, headboard, headdress",False,False,0,3.2534999772906303
+Autocomplete,Prefix Search,uni,unions,"uni, uniconer, unidentified, unidirectional, unification",False,False,0,2.8323999140411615
+Autocomplete,Prefix Search,str,strive,"straddled, straddling, strafaci, strafe, strafing",False,False,0,2.8844999615103006
+Autocomplete,Prefix Search,par,partner,"par, parable, parables, parachute, parachutes",False,False,0,5.14420005492866
+Autocomplete,Prefix Search,ski,skimmed,"ski, skid, skidded, skidding, skiddy",False,False,0,2.658899873495102
+Autocomplete,Prefix Search,for,forgotten,"for, forage, forages, foraging, forand",False,False,0,2.619700040668249
+Autocomplete,Prefix Search,pow,powder,"pow, powder, powdered, powderpuff, powders",False,True,2,2.7376001235097647
+Autocomplete,Prefix Search,dep,deposits,"depart, departed, departing, department, department's",False,False,0,2.701899968087673
+Autocomplete,Prefix Search,dep,depths,"depart, departed, departing, department, department's",False,False,0,3.2885000109672546
+Autocomplete,Prefix Search,chu,church,"chubby, chuck, chuckle, chuckled, chuckles",False,False,0,2.905000001192093
+Autocomplete,Prefix Search,tic,tickets,"tic, tick, ticked, ticker, ticket",False,False,0,3.099299967288971
+Autocomplete,Prefix Search,gau,gaudy,"gauche, gaucherie, gaucheries, gaudy, gauer",False,True,4,2.761899959295988
+Autocomplete,Prefix Search,tru,trusted,"tru, truant, truce, truck, truck's",False,False,0,3.167100017890334
+Autocomplete,Prefix Search,cat,catalogue,"cat, cat's, cataclysmic, catalog, catalogs",False,False,0,3.938700072467327
+Autocomplete,Prefix Search,all,allies,"all, alla, allah, allan, allay",False,False,0,3.7891999818384647
+Autocomplete,Prefix Search,pre,predicting,"pre, preach, preached, preacher, preachers",False,False,0,2.962700091302395
+Autocomplete,Prefix Search,pla,placement,"placating, place, placed, placeless, placement",False,True,5,3.0801999382674694
+Autocomplete,Prefix Search,rol,roles,"roland, role, roleplayed, roleplaying, roles",False,True,5,3.7037001457065344
+Autocomplete,Prefix Search,cla,class,"clad, cladding, claim, claimant, claimants",False,False,0,4.06969990581274
+Autocomplete,Prefix Search,per,perverse,"per, peralta, perasso, perceive, perceived",False,False,0,2.9823998920619488
+Autocomplete,Prefix Search,dev,deviation,"devastate, devastated, devastating, devastatingly, devastation",False,False,0,5.079200025647879
+Autocomplete,Prefix Search,hon,honeymoon,"hon, hon'ble, honan, hondo, hone",False,False,0,4.3432998936623335
+Autocomplete,Prefix Search,vio,viola,"vioiln, viola, viola's, violate, violated",False,True,2,5.791599862277508
+Autocomplete,Prefix Search,obs,obscure,"obscene, obscenities, obscenity, obscure, obscured",False,True,4,3.5264000762254
+Autocomplete,Prefix Search,aut,autocollimator,"authentic, authentically, authenticate, authenticated, authentication",False,False,0,3.6176000721752644
+Autocomplete,Prefix Search,enz,enzymatic,"enzo, enzymatic, enzyme, enzymes",False,True,2,4.156399983912706
+Autocomplete,Prefix Search,spa,spans,"spa, space, spacecraft, spaced, spacer",False,False,0,4.5131000224500895
+Autocomplete,Prefix Search,eve,everything,"eve, evegeni, evelyn, even, evening",False,False,0,3.561299992725253
+Autocomplete,Prefix Search,cle,clerical,"clean, cleaned, cleaner, cleaners, cleaning",False,False,0,2.8377999551594257
+Autocomplete,Prefix Search,yug,yugoslav,"yugoslav, yugoslavia",True,True,1,2.648700028657913
+Autocomplete,Prefix Search,ley,leyte,"leyden, leyte",False,True,2,3.962599905207753
+Autocomplete,Prefix Search,bis,bishops,"biscayne, biscuit, biscuits, bishop, bishopry",False,False,0,3.9563002064824104
+Autocomplete,Prefix Search,min,minors,"min, minaces, minarets, minber, mince",False,False,0,2.6007001288235188
+Autocomplete,Prefix Search,est,establishment,"est, establish, established, establishes, establishing",False,False,0,2.5562001392245293
+Autocomplete,Prefix Search,for,fortunately,"for, forage, forages, foraging, forand",False,False,0,2.9372998978942633
+Autocomplete,Prefix Search,gen,generations,"gen, gender, genders, gene, genealogies",False,False,0,2.934299875050783
+Autocomplete,Prefix Search,sup,supreme,"sup, super, superb, superbly, superceded",False,False,0,3.1294000800698996
+Autocomplete,Prefix Search,con,conversions,"con, conan, conant, conant's, concave",False,False,0,3.408099990338087
+Autocomplete,Prefix Search,enf,enforcing,"enfant, enfield, enforce, enforceable, enforced",False,False,0,3.150699893012643
+Autocomplete,Prefix Search,unh,unhappily,"unhappiest, unhappily, unhappiness, unhappy, unharmonious",False,True,2,3.7873999681323767
+Autocomplete,Prefix Search,str,stricken,"straddled, straddling, strafaci, strafe, strafing",False,False,0,3.7352999206632376
+Autocomplete,Prefix Search,neu,neutrophils,"neuberger, neumann, neural, neuralgia, neurasthenic",False,False,0,3.3852998167276382
+Autocomplete,Prefix Search,str,stranded,"straddled, straddling, strafaci, strafe, strafing",False,False,0,2.861500019207597
+Autocomplete,Prefix Search,for,fortified,"for, forage, forages, foraging, forand",False,False,0,2.52439989708364
+Autocomplete,Prefix Search,now,nowadays,"now, nowacki, nowadays, nowhere",False,True,3,3.1212999019771814
+Autocomplete,Prefix Search,dru,drunk,"drudgery, drug, drug's, druggan, drugged",False,False,0,4.262699978426099
+Autocomplete,Prefix Search,com,commitments,"com, comanche, comany's, comas, comb",False,False,0,4.230899969115853
+Autocomplete,Prefix Search,fol,follows,"fold, folded, folder, folders, folding",False,False,0,3.0610000248998404
+Autocomplete,Prefix Search,per,percentage,"per, peralta, perasso, perceive, perceived",False,False,0,2.8725999873131514
+Autocomplete,Prefix Search,lou,louis,"lou, louchheim, loud, louder, loudest",False,False,0,2.9662000015378
+Autocomplete,Prefix Search,sha,shake,"sha, shabbat, shabbily, shabby, shack",False,False,0,2.8287998866289854
+Autocomplete,Prefix Search,com,committees,"com, comanche, comany's, comas, comb",False,False,0,2.9316998552531004
+Autocomplete,Prefix Search,fid,fidel,"fiddle, fiddles, fiddlesticks, fiddling, fide",False,False,0,2.7383998967707157
+Autocomplete,Prefix Search,tul,tulip,"tulane, tularemia, tulip, tulips, tulle",False,True,3,2.483299933373928
+Autocomplete,Prefix Search,flo,flour,"flo, float, floated, floater, floating",False,False,0,2.8502000495791435
+Autocomplete,Prefix Search,sop,sophia,"sop, sophia, sophia's, sophias, sophie",False,True,2,2.670200075954199
+Autocomplete,Prefix Search,imp,impulses,"impact, impacted, impacts, impair, impaired",False,False,0,2.650999929755926
+Autocomplete,Prefix Search,def,define,"def, defacing, default, defaulted, defeat",False,False,0,2.7335998602211475
+Autocomplete,Prefix Search,det,detecting,"detach, detachable, detached, detachment, detail",False,False,0,2.6416999753564596
+Autocomplete,Prefix Search,sar,sarah,"sara, sara's, saracens, sarah, sarah's",False,True,4,3.5516000352799892
+Autocomplete,Prefix Search,wid,widely,"wide, widegrip, widely, widen, widened",False,True,3,2.6438001077622175
+Autocomplete,Prefix Search,mat,matches,"mat, matamoras, match, matched, matches",False,True,5,2.6276998687535524
+Autocomplete,Prefix Search,hin,hints,"hinckley, hind, hindemith's, hindered, hindering",False,False,0,2.575299935415387
+Autocomplete,Prefix Search,gon,gonna,"gone, gonna, gonne, gontran, gonzales",False,True,2,2.535899868234992
+Autocomplete,Prefix Search,mon,montgomery,"mon, monacle, monagan, monarch, monarque",False,False,0,3.8705000188201666
+Autocomplete,Prefix Search,bat,battery,"bat, batavia, batch, batchelder, bateau",False,False,0,3.027200000360608
+Autocomplete,Prefix Search,gre,greenwich,"gre, gre't, grease, greased, greases",False,False,0,2.668699948117137
+Autocomplete,Prefix Search,res,residential,"resale, rescind, rescinded, rescue, rescued",False,False,0,2.7266000397503376
+Autocomplete,Prefix Search,eco,economists,"ecole, ecological, economic, economical, economically",False,False,0,2.6147000025957823
+Autocomplete,Prefix Search,pan,panting,"pan, panaceas, panama, pancho, pancrazio",False,False,0,2.6455000042915344
+Autocomplete,Prefix Search,seg,segregated,"segal's, segment, segmental, segments, segovia",False,False,0,2.9996000230312347
+Autocomplete,Prefix Search,cou,councils,"couch, couched, couches, coudn, cough",False,False,0,2.8506999369710684
+Autocomplete,Prefix Search,lan,language,"lana, lancashire, lancaster, lance, lanced",False,False,0,2.657300094142556
+Autocomplete,Prefix Search,att,attorney,"att, atta, attach, attached, attaches",False,False,0,2.9551999177783728
+Autocomplete,Prefix Search,vol,volunteered,"vol, volare, volatile, volatilization, volcanic",False,False,0,2.962500089779496
+Autocomplete,Prefix Search,roy,royalty,"roy, roy's, royal, royale, royalties",False,False,0,3.751700045540929
+Autocomplete,Prefix Search,con,connections,"con, conan, conant, conant's, concave",False,False,0,3.3282998483628035
+Autocomplete,Prefix Search,tru,truth,"tru, truant, truce, truck, truck's",False,False,0,2.3872999008744955
+Autocomplete,Prefix Search,ign,ignorance,"ignazio, igneous, ignite, ignited, ignition",False,False,0,2.818899927660823
+Autocomplete,Prefix Search,pit,pitching,"pit, pitch, pitched, pitcher, pitchers",False,False,0,2.8580999933183193
+Autocomplete,Prefix Search,pat,patents,"pat, pat's, patagonians, patch, patched",False,False,0,2.834100043401122
+Autocomplete,Prefix Search,app,appeal,"app, appalachian, appalachians, appalled, appalling",False,False,0,2.95590003952384
+Autocomplete,Prefix Search,alb,albumin,"alba, albacore, albania, albanian, albanians",False,False,0,2.658399986103177
+Autocomplete,Prefix Search,bus,businesses,"bus, busboy, busch, buses, bush",False,False,0,2.7103000320494175
+Autocomplete,Prefix Search,abd,abdomen,"abdallah, abdomen, abdominal, abdominis, abduction",False,True,2,2.735899994149804
+Autocomplete,Prefix Search,des,desperate,"des, descartes, descend, descendant, descendants",False,False,0,2.701299963518977
+Autocomplete,Prefix Search,sta,statements,"stab, stabat, stabbed, stabilities, stability",False,False,0,2.962100086733699
+Autocomplete,Prefix Search,tan,tangled,"tan, tandem, taney's, tang, tanganika",False,False,0,4.240900045260787
+Autocomplete,Prefix Search,joi,joints,"joie, join, joined, joiner, joiners",False,False,0,3.1841001473367214
+Autocomplete,Prefix Search,pol,polish,"pol, poland, poland's, polar, polaris",False,False,0,2.71020014770329
+Autocomplete,Prefix Search,hop,hopeful,"hop, hope, hope's, hoped, hopedale",False,False,0,3.179799998179078
+Autocomplete,Prefix Search,pas,passion,"pas, pasadena, pasadena's, pascagoula, pascal",False,False,0,3.854400012642145
+Autocomplete,Prefix Search,man,manuscript,"man, man's, mana, manage, managed",False,False,0,2.957400167360902
+Autocomplete,Prefix Search,fil,filled,"fil, filagree, filament, filaments, filbert",False,False,0,2.969499910250306
+Autocomplete,Prefix Search,pet,peterson,"pet, petals, pete, pete's, peter",False,False,0,2.679100027307868
+Autocomplete,Prefix Search,boo,booking,"boo, boobify, booboo, booby, boogie",False,False,0,2.774599939584732
+Autocomplete,Prefix Search,bew,bewildered,"bewail, beware, bewhiskered, bewildered, bewilderedly",False,True,4,2.683499827980995
+Autocomplete,Prefix Search,sep,septa,"separable, separate, separated, separately, separateness",False,False,0,3.0144997872412205
+Autocomplete,Prefix Search,ere,erection,"ere, erect, erected, erecting, erection",False,True,5,2.627299865707755
+Autocomplete,Prefix Search,ken,kentucky,"ken, keng, kenilworth, kennan, kennan's",False,False,0,2.1074998658150434
+Autocomplete,Prefix Search,ded,deductible,"dedicated, dedicates, dedication, dedifferentiated, deduce",False,False,0,2.6761998888105154
+Autocomplete,Prefix Search,wag,wages,"wage, waged, wager, wages, wagged",False,True,4,2.976899966597557
+Autocomplete,Prefix Search,gro,growth,"groan, groaned, groaning, groat, grocer",False,False,0,2.8894999995827675
+Autocomplete,Prefix Search,ant,antiseptic,"ant, anta, antagonised, antagonism, antagonisms",False,False,0,3.1046001240611076
+Autocomplete,Prefix Search,imm,immense,"immaculate, immanent, immaterial, immature, immaturity",False,False,0,3.117899876087904
+Autocomplete,Prefix Search,und,understanding,"und, undamaged, undaunted, undeceiving, undeclared",False,False,0,2.7583998162299395
+Autocomplete,Prefix Search,orb,orbits,"orb, orbit, orbital, orbiting, orbits",False,True,5,2.625599969178438
+Autocomplete,Prefix Search,wat,water,"watch, watchdog, watched, watchers, watches",False,False,0,2.7237997855991125
+Autocomplete,Prefix Search,cle,clerfayt,"clean, cleaned, cleaner, cleaners, cleaning",False,False,0,3.3897999674081802
+Autocomplete,Prefix Search,bea,beardens,"bea, beach, beaches, beachhead, beaching",False,False,0,3.773199860006571
+Autocomplete,Prefix Search,cou,counted,"couch, couched, couches, coudn, cough",False,False,0,2.82689998857677
+Autocomplete,Prefix Search,can,candidates,"can, can't, canada, canada's, canadian",False,False,0,2.2853000555187464
+Autocomplete,Prefix Search,hin,hinted,"hinckley, hind, hindemith's, hindered, hindering",False,False,0,2.437500050291419
+Autocomplete,Prefix Search,tri,triumphantly,"tri, triad, trial, trials, triamcinolone",False,False,0,3.1331998761743307
+Autocomplete,Prefix Search,res,responsible,"resale, rescind, rescinded, rescue, rescued",False,False,0,3.018900053575635
+Autocomplete,Prefix Search,pur,purchases,"purcell, purchase, purchased, purchaser's, purchasers",False,False,0,3.4449000377207994
+Autocomplete,Prefix Search,app,applies,"app, appalachian, appalachians, appalled, appalling",False,False,0,2.5285000447183847
+Autocomplete,Prefix Search,wil,wildlife,"wil, wilbur, wilcke, wilcox, wild",False,False,0,2.7929001953452826
+Autocomplete,Prefix Search,equ,equation,"equ, equal, equality, equalization, equalize",False,False,0,3.3258998300880194
+Autocomplete,Prefix Search,tom,tomorrow,"tom, tom's, tomas, tomato, tomatoes",False,False,0,2.673099981620908
+Autocomplete,Prefix Search,enh,enhance,"enhance, enhanced, enhances, enhancing",True,True,1,3.6534001119434834
+Autocomplete,Prefix Search,see,seems,"see, seeberg, seebohm, seebohm's, seed",False,False,0,3.714800113812089
+Autocomplete,Prefix Search,dis,disability,"disabilities, disability, disable, disabled, disabling",False,True,2,2.5464999489486217
+Autocomplete,Prefix Search,dim,diminished,"dim, dimaggio, diman, diman's, dime",False,False,0,2.8663999401032925
+Autocomplete,Prefix Search,som,sometimes,"soma, somatic, somay, somber, sombre",False,False,0,3.0773000326007605
+Autocomplete,Prefix Search,dif,differential,"differ, differed, difference, differences, different",False,False,0,3.069399856030941
+Autocomplete,Prefix Search,voy,voyage,"voyage, voyager, voyages, voyageurs",True,True,1,3.0147999059408903
+Autocomplete,Prefix Search,oli,oliver,"olim, olive, olivefaced, oliver, oliver's",False,True,4,2.652500057592988
+Autocomplete,Prefix Search,und,understand,"und, undamaged, undaunted, undeceiving, undeclared",False,False,0,3.139300039038062
+Autocomplete,Prefix Search,kno,knowing,"knob, knobby, knobs, knock, knockdown",False,False,0,2.6092000771313906
+Autocomplete,Prefix Search,out,outcome,"out, out'n, outback, outboard, outboards",False,False,0,2.5915000587701797
+Autocomplete,Prefix Search,arc,architects,"arc, arcade, arcaded, arcades, arch",False,False,0,3.6983999889343977
+Autocomplete,Prefix Search,sta,starvation,"stab, stabat, stabbed, stabilities, stability",False,False,0,2.90270010009408
+Autocomplete,Prefix Search,sig,sights,"sigemund, sigh, sighed, sighing, sighs",False,False,0,2.75409989990294
+Autocomplete,Prefix Search,beh,behaved,"behahn, behalf, behan, behave, behaved",False,True,5,2.693000016734004
+Autocomplete,Prefix Search,ele,elections,"eleanor, eleazar, elec, elec's, elect",False,False,0,2.687800209969282
+Autocomplete,Prefix Search,kno,knowledge,"knob, knobby, knobs, knock, knockdown",False,False,0,2.6412999723106623
+Autocomplete,Prefix Search,wan,wandered,"wan, wand, wander, wandered, wanderer",False,True,4,3.1791001092642546
+Autocomplete,Prefix Search,sch,scholarship,"schaack, schaefer, schaeffer, schaffner, schang",False,False,0,2.4925998877733946
+Autocomplete,Prefix Search,hum,humor,"hum, humaine, human, humane, humanely",False,False,0,3.3915999811142683
+Autocomplete,Prefix Search,oth,othon,"othello, other, other's, others, others'",False,False,0,2.6024000253528357
+Autocomplete,Prefix Search,wor,workers,"worcester, worcestershire, word, worded, wording",False,False,0,2.7767999563366175
+Autocomplete,Frequency Search,dec,decreases,"decided, decision, declared, december, decisions",False,False,0,3.9868000894784927
+Autocomplete,Frequency Search,unc,unconcerned,"uncle, unconscious, uncertain, uncertainty, uncomfortable",False,False,0,4.319099942222238
+Autocomplete,Frequency Search,ste,steps,"step, steps, steel, stepped, steady",False,True,2,3.9325999096035957
+Autocomplete,Frequency Search,inc,increased,"increase, including, increased, include, income",False,True,3,3.368500154465437
+Autocomplete,Frequency Search,win,winked,"window, winter, wine, wind, win",False,False,0,3.417799947783351
+Autocomplete,Frequency Search,con,convertible,"control, conditions, congress, considered, concerned",False,False,0,6.076799938455224
+Autocomplete,Frequency Search,aut,authorities,"authority, automobile, author, automatic, authorities",False,True,5,3.6678998731076717
+Autocomplete,Frequency Search,bla,blame,"black, blame, blanket, blanche, blast",False,True,2,3.457200014963746
+Autocomplete,Frequency Search,act,actives,"action, act, actually, activity, activities",False,False,0,3.5712001845240593
+Autocomplete,Frequency Search,adj,adjustments,"adjusted, adjustment, adjustments, adjust, adjoining",False,True,3,8.649500086903572
+Autocomplete,Frequency Search,ref,referring,"reference, refused, referred, reflected, reflection",False,False,0,4.803299903869629
+Autocomplete,Frequency Search,cof,coffin,"coffee, coffin, coffeepot, cofactors, coffeecup",False,True,2,4.645099863409996
+Autocomplete,Frequency Search,nic,nickel,"nice, nick, nicolas, nickname, nicely",False,False,0,3.4030000679194927
+Autocomplete,Frequency Search,moc,mocking,"mock, mocking, mocked, moccasins, mockery",False,True,2,3.680800087749958
+Autocomplete,Frequency Search,cry,crying,"cry, crystal, crying, crystals, crystalline",False,True,3,3.516299882903695
+Autocomplete,Frequency Search,tur,turning,"turned, turn, turning, turns, turnpike",False,True,3,3.790399990975857
+Autocomplete,Frequency Search,tri,tribal,"tried, trial, trip, trials, trips",False,False,0,5.198800005018711
+Autocomplete,Frequency Search,ele,elephants,"elements, election, electric, electronic, element",False,False,0,3.119400003924966
+Autocomplete,Frequency Search,ven,venetian,"venture, venus, vengeance, vent, venice",False,False,0,3.343299962580204
+Autocomplete,Frequency Search,per,perpetual,"per, perhaps, period, personal, person",False,False,0,3.557500196620822
+Autocomplete,Frequency Search,mea,measured,"means, mean, meaning, meant, measure",False,False,0,3.763000015169382
+Autocomplete,Frequency Search,par,parkway,"part, party, particular, particularly, parts",False,False,0,3.8777999579906464
+Autocomplete,Frequency Search,ver,verse,"very, version, verse, verbal, vermont",False,True,3,3.376399865373969
+Autocomplete,Frequency Search,tou,touchdown,"touch, touched, tour, tough, tournament",False,False,0,3.460800042375922
+Autocomplete,Frequency Search,mar,marvel,"market, march, married, marriage, mary",False,False,0,3.4978000912815332
+Autocomplete,Frequency Search,lev,leveling,"level, levels, lever, leveling, leveled",False,True,4,5.30440011061728
+Autocomplete,Frequency Search,ita,italians,"italian, italy, italians, italics, italo",False,True,3,2.8257998637855053
+Autocomplete,Frequency Search,com,complaint,"come, company, community, common, complete",False,False,0,3.6712000146508217
+Autocomplete,Frequency Search,spe,spear,"special, specific, speak, spent, speed",False,False,0,3.43999988399446
+Autocomplete,Frequency Search,app,applaud,"appeared, apparently, approach, appear, applied",False,False,0,3.894499968737364
+Autocomplete,Frequency Search,pre,prescribed,"president, present, pressure, press, pretty",False,False,0,3.7064000498503447
+Autocomplete,Frequency Search,cha,charges,"change, chance, changes, charge, character",False,False,0,3.5973999183624983
+Autocomplete,Frequency Search,mov,moving,"moved, move, movement, moving, movements",False,True,4,3.4025998320430517
+Autocomplete,Frequency Search,tra,train,"training, trade, tradition, train, traditional",False,True,4,3.655300009995699
+Autocomplete,Frequency Search,veg,vegetable,"vegetables, vegetable, vegas, vegetation, vegetarian",False,True,2,3.6637999583035707
+Autocomplete,Frequency Search,evi,evils,"evidence, evil, evident, evidently, evidenced",False,False,0,3.01179988309741
+Autocomplete,Frequency Search,sch,schools,"school, schools, scheduled, schedule, scholarship",False,True,2,3.486800007522106
+Autocomplete,Frequency Search,hap,happily,"happened, happy, happen, happens, happening",False,False,0,3.7345997989177704
+Autocomplete,Frequency Search,dis,disappear,"district, distance, discussion, distribution, discovered",False,False,0,4.101000027731061
+Autocomplete,Frequency Search,isl,islands,"island, islands, island's, islanders, isle",False,True,2,3.37080005556345
+Autocomplete,Frequency Search,fau,faulkner,"faulkner, fault, faulkner's, faulty, faults",True,True,1,3.3249000553041697
+Autocomplete,Frequency Search,dra,drawer,"drawn, dramatic, draw, drama, drawing",False,False,0,3.73189989477396
+Autocomplete,Frequency Search,kno,knocked,"know, known, knowledge, knows, knowing",False,False,0,3.3084999304264784
+Autocomplete,Frequency Search,blo,bloomed,"blood, block, blocks, blow, blonde",False,False,0,4.6045000199228525
+Autocomplete,Frequency Search,com,common,"come, company, community, common, complete",False,True,4,3.5613002255558968
+Autocomplete,Frequency Search,con,conflicts,"control, conditions, congress, considered, concerned",False,False,0,4.003100097179413
+Autocomplete,Frequency Search,cur,curse,"current, curious, curve, currently, cure",False,False,0,3.513399977236986
+Autocomplete,Frequency Search,bug,buggy,"bugs, buggy, bug, bugging, bugged",False,True,2,4.22890018671751
+Autocomplete,Frequency Search,ern,ernie,"ernie, ernest, ernst, ernie's",True,True,1,4.249699879437685
+Autocomplete,Frequency Search,tou,touched,"touch, touched, tour, tough, tournament",False,True,2,4.385699983686209
+Autocomplete,Frequency Search,chr,christmas,"christian, christ, christianity, christmas, christ's",False,True,4,4.351400071755052
+Autocomplete,Frequency Search,ext,extremes,"extent, extreme, extended, extra, extremely",False,False,0,5.466599948704243
+Autocomplete,Frequency Search,per,permit,"per, perhaps, period, personal, person",False,False,0,4.085599910467863
+Autocomplete,Frequency Search,epo,epoch,"epoch, epoxy",True,True,1,4.482700023800135
+Autocomplete,Frequency Search,pos,possessed,"possible, position, post, positive, possibility",False,False,0,3.8403000216931105
+Autocomplete,Frequency Search,inq,inquire,"inquiries, inquiry, inquired, inquire, inquest",False,True,4,3.8024999666959047
+Autocomplete,Frequency Search,com,commit,"come, company, community, common, complete",False,False,0,3.8819999899715185
+Autocomplete,Frequency Search,com,compliance,"come, company, community, common, complete",False,False,0,3.8336999714374542
+Autocomplete,Frequency Search,hea,headlights,"head, heard, heart, hear, heavy",False,False,0,3.63549985922873
+Autocomplete,Frequency Search,uni,unions,"united, university, union, unit, units",False,False,0,4.68040001578629
+Autocomplete,Frequency Search,str,strive,"street, strong, strength, straight, stress",False,False,0,3.6372998729348183
+Autocomplete,Frequency Search,par,partner,"part, party, particular, particularly, parts",False,False,0,3.265699837356806
+Autocomplete,Frequency Search,ski,skimmed,"skin, skill, skills, skilled, skirt",False,False,0,4.022700013592839
+Autocomplete,Frequency Search,for,forgotten,"for, form, force, forces, foreign",False,False,0,3.7459000013768673
+Autocomplete,Frequency Search,pow,powder,"power, powers, powerful, powder, powell",False,True,4,3.467999864369631
+Autocomplete,Frequency Search,dep,deposits,"department, depth, depends, depend, dependent",False,False,0,3.4760001581162214
+Autocomplete,Frequency Search,dep,depths,"department, depth, depends, depend, dependent",False,False,0,3.9019999094307423
+Autocomplete,Frequency Search,chu,church,"church, churches, chuck, churchill, chuckled",True,True,1,4.0797998663038015
+Autocomplete,Frequency Search,tic,tickets,"ticket, tickets, ticonderoga, tick, ticked",False,True,2,4.479900002479553
+Autocomplete,Frequency Search,gau,gaudy,"gauge, gaudy, gaunt, gaulle, gauer",False,True,2,4.257800057530403
+Autocomplete,Frequency Search,tru,trusted,"true, truth, trust, truck, truly",False,False,0,4.720200086012483
+Autocomplete,Frequency Search,cat,catalogue,"cattle, catholic, catch, catholics, categories",False,False,0,3.5535001661628485
+Autocomplete,Frequency Search,all,allies,"all, allowed, allow, allotment, allowing",False,False,0,3.737499937415123
+Autocomplete,Frequency Search,pre,predicting,"president, present, pressure, press, pretty",False,False,0,3.6831998731940985
+Autocomplete,Frequency Search,pla,placement,"place, plan, play, plane, planning",False,False,0,3.8741999305784702
+Autocomplete,Frequency Search,rol,roles,"role, rolled, roles, roll, rolling",False,True,3,3.593800123780966
+Autocomplete,Frequency Search,cla,class,"class, clay, claim, classes, claims",True,True,1,4.480100004002452
+Autocomplete,Frequency Search,per,perverse,"per, perhaps, period, personal, person",False,False,0,3.805899992585182
+Autocomplete,Frequency Search,dev,deviation,"development, developed, develop, device, developing",False,False,0,3.5230000503361225
+Autocomplete,Frequency Search,hon,honeymoon,"honor, honest, honey, honored, honors",False,False,0,3.375199856236577
+Autocomplete,Frequency Search,vio,viola,"violence, violent, violation, violently, viola",False,True,5,3.474900033324957
+Autocomplete,Frequency Search,obs,obscure,"observed, observations, observation, observe, observers",False,False,0,3.2984998542815447
+Autocomplete,Frequency Search,aut,autocollimator,"authority, automobile, author, automatic, authorities",False,False,0,3.737999824807048
+Autocomplete,Frequency Search,enz,enzymatic,"enzymes, enzyme, enzymatic, enzo",False,True,3,3.5760998725891113
+Autocomplete,Frequency Search,spa,spans,"space, spanish, spare, span, spark",False,False,0,3.5782000049948692
+Autocomplete,Frequency Search,eve,everything,"even, every, ever, everything, evening",False,True,4,3.8076001219451427
+Autocomplete,Frequency Search,cle,clerical,"clear, clearly, clean, cleaning, clerk",False,False,0,4.377400036901236
+Autocomplete,Frequency Search,yug,yugoslav,"yugoslav, yugoslavia",True,True,1,2.932499861344695
+Autocomplete,Frequency Search,ley,leyte,"leyte, leyden",True,True,1,3.558700205758214
+Autocomplete,Frequency Search,bis,bishops,"bishop, bishops, biscuits, bisque, biscayne",False,True,2,3.484299872070551
+Autocomplete,Frequency Search,min,minors,"mind, minutes, minimum, minute, mine",False,False,0,4.083199892193079
+Autocomplete,Frequency Search,est,establishment,"established, estimated, establish, establishment, estate",False,True,4,3.774199867621064
+Autocomplete,Frequency Search,for,fortunately,"for, form, force, forces, foreign",False,False,0,3.515999997034669
+Autocomplete,Frequency Search,gen,generations,"general, generally, generation, genuine, gently",False,False,0,3.3084999304264784
+Autocomplete,Frequency Search,sup,supreme,"support, supply, suppose, supposed, supported",False,False,0,3.8012999575585127
+Autocomplete,Frequency Search,con,conversions,"control, conditions, congress, considered, concerned",False,False,0,7.6229998376220465
+Autocomplete,Frequency Search,enf,enforcing,"enforced, enforcement, enforce, enforcing, enforceable",False,True,4,3.330100094899535
+Autocomplete,Frequency Search,unh,unhappily,"unhappy, unhappily, unhappiness, unheard, unhealthy",False,True,2,3.3150999806821346
+Autocomplete,Frequency Search,str,stricken,"street, strong, strength, straight, stress",False,False,0,4.625400062650442
+Autocomplete,Frequency Search,neu,neutrophils,"neutral, neurotic, neutralist, neurosis, neutralism",False,False,0,3.4151000436395407
+Autocomplete,Frequency Search,str,stranded,"street, strong, strength, straight, stress",False,False,0,3.6925000604242086
+Autocomplete,Frequency Search,for,fortified,"for, form, force, forces, foreign",False,False,0,3.7903001066297293
+Autocomplete,Frequency Search,now,nowadays,"now, nowhere, nowadays, nowacki",False,True,3,4.227000055834651
+Autocomplete,Frequency Search,dru,drunk,"drunk, drugs, drug, drums, drum",True,True,1,3.467300208285451
+Autocomplete,Frequency Search,com,commitments,"come, company, community, common, complete",False,False,0,3.5019998904317617
+Autocomplete,Frequency Search,fol,follows,"following, followed, follow, follows, folk",False,True,4,3.3921999856829643
+Autocomplete,Frequency Search,per,percentage,"per, perhaps, period, personal, person",False,False,0,3.7463000044226646
+Autocomplete,Frequency Search,lou,louis,"louis, louisiana, loud, loudly, lou",True,True,1,3.9280999917536974
+Autocomplete,Frequency Search,sha,shake,"shall, share, shape, sharp, shares",False,False,0,3.5160998813807964
+Autocomplete,Frequency Search,com,committees,"come, company, community, common, complete",False,False,0,3.756000194698572
+Autocomplete,Frequency Search,fid,fidel,"fidelity, fidel, fiddle, fiddles, fiddlesticks",False,True,2,3.3966999035328627
+Autocomplete,Frequency Search,tul,tulip,"tulip, tultul, tularemia, tulips, tulane",True,True,1,4.3403999879956245
+Autocomplete,Frequency Search,flo,flour,"floor, flow, flowers, flower, flood",False,False,0,3.9262999780476093
+Autocomplete,Frequency Search,sop,sophia,"sophisticated, sophistication, sophia, soprano, sophomore",False,True,3,3.2552999909967184
+Autocomplete,Frequency Search,imp,impulses,"important, importance, impossible, impact, improved",False,False,0,3.590499982237816
+Autocomplete,Frequency Search,def,define,"defense, defined, definition, definite, defeat",False,False,0,3.628700040280819
+Autocomplete,Frequency Search,det,detecting,"determined, determine, detail, details, detailed",False,False,0,3.4700999967753887
+Autocomplete,Frequency Search,sar,sarah,"sarah, sargent, sara, sarah's, saratoga",True,True,1,3.391500096768141
+Autocomplete,Frequency Search,wid,widely,"wide, widely, widespread, widow, wider",False,True,2,3.4078999888151884
+Autocomplete,Frequency Search,mat,matches,"matter, material, materials, matters, match",False,False,0,3.7875999696552753
+Autocomplete,Frequency Search,hin,hints,"hino, hints, hint, hinted, hinges",False,True,2,5.284999962896109
+Autocomplete,Frequency Search,gon,gonna,"gone, gonna, gonzales, gontran, gonzalez",False,True,2,3.355500055477023
+Autocomplete,Frequency Search,mon,montgomery,"money, months, month, monday, monthly",False,False,0,3.626300022006035
+Autocomplete,Frequency Search,bat,battery,"battle, bath, battery, bat, bathroom",False,True,3,4.427199950441718
+Autocomplete,Frequency Search,gre,greenwich,"great, greater, green, greatest, greek",False,False,0,4.027800168842077
+Autocomplete,Frequency Search,res,residential,"result, research, rest, results, respect",False,False,0,4.337799968197942
+Autocomplete,Frequency Search,eco,economists,"economic, economy, economical, economics, economically",False,False,0,3.4323001746088266
+Autocomplete,Frequency Search,pan,panting,"panels, panel, panic, pan, pansies",False,False,0,5.07770013064146
+Autocomplete,Frequency Search,seg,segregated,"segregated, segment, segments, segregation, segovia",True,True,1,5.2801999263465405
+Autocomplete,Frequency Search,cou,councils,"could, course, country, court, couldn't",False,False,0,3.512999974191189
+Autocomplete,Frequency Search,lan,language,"land, language, languages, lane, landing",False,True,2,3.95429995842278
+Autocomplete,Frequency Search,att,attorney,"attention, attack, attitude, attempt, attorney",False,True,5,3.5400998312979937
+Autocomplete,Frequency Search,vol,volunteered,"volume, volumes, volunteers, voluntary, voltage",False,False,0,3.7265000864863396
+Autocomplete,Frequency Search,roy,royalty,"royal, roy, royalty, royce, royalties",False,True,3,3.2959000673145056
+Autocomplete,Frequency Search,con,connections,"control, conditions, congress, considered, concerned",False,False,0,4.0799998678267
+Autocomplete,Frequency Search,tru,truth,"true, truth, trust, truck, truly",False,True,2,4.465499892830849
+Autocomplete,Frequency Search,ign,ignorance,"ignored, ignore, ignorance, ignorant, ignition",False,True,3,5.2281999960541725
+Autocomplete,Frequency Search,pit,pitching,"pittsburgh, pitch, pitcher, pit, pitched",False,False,0,4.148999927565455
+Autocomplete,Frequency Search,pat,patents,"pattern, patient, patterns, path, patent",False,False,0,3.4501999616622925
+Autocomplete,Frequency Search,app,appeal,"appeared, apparently, approach, appear, applied",False,False,0,3.966999938711524
+Autocomplete,Frequency Search,alb,albumin,"albert, albany, albumin, album, albania",False,True,3,3.398299915716052
+Autocomplete,Frequency Search,bus,businesses,"business, busy, bus, businesses, businessmen",False,True,4,4.471200052648783
+Autocomplete,Frequency Search,abd,abdomen,"abdomen, abdominal, abdallah, abdominis, abduction",True,True,1,3.7944999057799578
+Autocomplete,Frequency Search,des,desperate,"described, design, designed, despite, desire",False,False,0,3.467499976977706
+Autocomplete,Frequency Search,sta,statements,"state, states, started, stage, start",False,False,0,4.4917999766767025
+Autocomplete,Frequency Search,tan,tangled,"tangent, tangible, tanks, tank, tan",False,False,0,5.379300098866224
+Autocomplete,Frequency Search,joi,joints,"join, joined, joint, joining, joints",False,True,5,2.896699821576476
+Autocomplete,Frequency Search,pol,polish,"political, policy, police, politics, policies",False,False,0,3.1443999614566565
+Autocomplete,Frequency Search,hop,hopeful,"hope, hoped, hopes, hoping, hopeless",False,False,0,3.3438000828027725
+Autocomplete,Frequency Search,pas,passion,"past, passed, pass, passing, passage",False,False,0,3.7238001823425293
+Autocomplete,Frequency Search,man,manuscript,"man, many, man's, manner, management",False,False,0,4.4877000618726015
+Autocomplete,Frequency Search,fil,filled,"filled, film, file, fill, filling",True,True,1,4.790999926626682
+Autocomplete,Frequency Search,pet,peterson,"peter, petitioner, pete, petition, peter's",False,False,0,4.929500166326761
+Autocomplete,Frequency Search,boo,booking,"book, books, boots, boost, boot",False,False,0,6.424700142815709
+Autocomplete,Frequency Search,bew,bewildered,"bewildered, beware, bewilderment, bewitched, bewail",True,True,1,2.838199958205223
+Autocomplete,Frequency Search,sep,septa,"separate, september, separated, sept, separation",False,False,0,3.5255998373031616
+Autocomplete,Frequency Search,ere,erection,"erected, erect, erection, erecting, ere",False,True,3,3.331500105559826
+Autocomplete,Frequency Search,ken,kentucky,"kennedy, kennedy's, kent, kentucky, ken",False,True,4,4.111599875614047
+Autocomplete,Frequency Search,ded,deductible,"dedicated, dedication, deduct, deduction, deductions",False,False,0,3.7465000059455633
+Autocomplete,Frequency Search,wag,wages,"wage, wagon, wages, wagner, wagons",False,True,3,3.2767998054623604
+Autocomplete,Frequency Search,gro,growth,"group, ground, growth, groups, growing",False,True,3,3.5095999483019114
+Autocomplete,Frequency Search,ant,antiseptic,"anti, anticipated, anticipation, anthony, antenna",False,False,0,3.6981001030653715
+Autocomplete,Frequency Search,imm,immense,"immediately, immediate, immortality, immense, immigrants",False,True,4,6.019300082698464
+Autocomplete,Frequency Search,und,understanding,"under, understand, understanding, understood, undoubtedly",False,True,3,3.868300002068281
+Autocomplete,Frequency Search,orb,orbits,"orbit, orbits, orbiting, orbital, orb",False,True,2,4.390399903059006
+Autocomplete,Frequency Search,wat,water,"water, watch, watched, watching, watson",True,True,1,4.545100033283234
+Autocomplete,Frequency Search,cle,clerfayt,"clear, clearly, clean, cleaning, clerk",False,False,0,3.9374001789838076
+Autocomplete,Frequency Search,bea,beardens,"beautiful, beauty, beat, beach, bear",False,False,0,3.5900999791920185
+Autocomplete,Frequency Search,cou,counted,"could, course, country, court, couldn't",False,False,0,3.6283000372350216
+Autocomplete,Frequency Search,can,candidates,"can, cannot, can't, candidates, candidate",False,True,4,5.115099949762225
+Autocomplete,Frequency Search,hin,hinted,"hino, hints, hint, hinted, hinges",False,True,4,4.124999977648258
+Autocomplete,Frequency Search,tri,triumphantly,"tried, trial, trip, trials, trips",False,False,0,2.965399995446205
+Autocomplete,Frequency Search,res,responsible,"result, research, rest, results, respect",False,False,0,4.23289998434484
+Autocomplete,Frequency Search,pur,purchases,"purpose, purposes, pure, purchase, purely",False,False,0,3.9123999886214733
+Autocomplete,Frequency Search,app,applies,"appeared, apparently, approach, appear, applied",False,False,0,4.964699968695641
+Autocomplete,Frequency Search,wil,wildlife,"will, william, willing, wilson, wild",False,False,0,3.3744999673217535
+Autocomplete,Frequency Search,equ,equation,"equipment, equal, equally, equivalent, equipped",False,False,0,3.4535001032054424
+Autocomplete,Frequency Search,tom,tomorrow,"tom, tomorrow, tommy, tomb, tomato",False,True,2,3.4541001077741385
+Autocomplete,Frequency Search,enh,enhance,"enhance, enhanced, enhancing, enhances",True,True,1,5.571999819949269
+Autocomplete,Frequency Search,see,seems,"see, seemed, seen, seems, seem",False,True,4,2.8154999017715454
+Autocomplete,Frequency Search,dis,disability,"district, distance, discussion, distribution, discovered",False,False,0,3.698199987411499
+Autocomplete,Frequency Search,dim,diminished,"dimensions, dimensional, dim, dimension, dimly",False,False,0,3.3893000800162554
+Autocomplete,Frequency Search,som,sometimes,"some, something, sometimes, somewhat, someone",False,True,3,4.938200116157532
+Autocomplete,Frequency Search,dif,differential,"different, difficult, difference, differences, difficulty",False,False,0,3.150900127366185
+Autocomplete,Frequency Search,voy,voyage,"voyage, voyageurs, voyager, voyages",True,True,1,3.3338998910039663
+Autocomplete,Frequency Search,oli,oliver,"olive, oliver, olivetti, oliver's, olim",False,True,2,3.311899956315756
+Autocomplete,Frequency Search,und,understand,"under, understand, understanding, understood, undoubtedly",False,True,2,3.92070016823709
+Autocomplete,Frequency Search,kno,knowing,"know, known, knowledge, knows, knowing",False,True,5,5.857300013303757
+Autocomplete,Frequency Search,out,outcome,"out, outside, output, outstanding, outlook",False,False,0,2.8736998792737722
+Autocomplete,Frequency Search,arc,architects,"arc, architect, arch, archaeology, arched",False,False,0,3.4320999402552843
+Autocomplete,Frequency Search,sta,starvation,"state, states, started, stage, start",False,False,0,4.3079000897705555
+Autocomplete,Frequency Search,sig,sights,"sign, sight, significant, signs, signal",False,False,0,3.803200088441372
+Autocomplete,Frequency Search,beh,behaved,"behind, behavior, behalf, behave, behaved",False,True,5,3.119200002402067
+Autocomplete,Frequency Search,ele,elections,"elements, election, electric, electronic, element",False,False,0,3.4153000451624393
+Autocomplete,Frequency Search,kno,knowledge,"know, known, knowledge, knows, knowing",False,True,3,3.5256000701338053
+Autocomplete,Frequency Search,wan,wandered,"want, wanted, wants, wanting, wander",False,False,0,3.4968999680131674
+Autocomplete,Frequency Search,sch,scholarship,"school, schools, scheduled, schedule, scholarship",False,True,5,5.444899899885058
+Autocomplete,Frequency Search,hum,humor,"human, humor, humanity, humble, humorous",False,True,2,3.019799944013357
+Autocomplete,Frequency Search,oth,othon,"other, others, otherwise, other's, othon",False,True,5,3.857299918308854
+Autocomplete,Frequency Search,wor,workers,"world, work, word, words, working",False,False,0,4.19000000692904
+Autocomplete,Trie Search,dec,decreases,"decided, decision, declared, december, decisions",False,False,0,0.48249983228743076
+Autocomplete,Trie Search,unc,unconcerned,"uncle, unconscious, uncertain, uncertainty, uncomfortable",False,False,0,0.6178000476211309
+Autocomplete,Trie Search,ste,steps,"step, steps, steel, stepped, steady",False,True,2,0.5474998615682125
+Autocomplete,Trie Search,inc,increased,"increase, including, increased, include, income",False,True,3,0.447999918833375
+Autocomplete,Trie Search,win,winked,"window, winter, wine, wind, win",False,False,0,0.20539993420243263
+Autocomplete,Trie Search,con,convertible,"control, conditions, congress, considered, concerned",False,False,0,1.5546001959592104
+Autocomplete,Trie Search,aut,authorities,"authority, automobile, author, automatic, authorities",False,True,5,0.1533001195639372
+Autocomplete,Trie Search,bla,blame,"black, blame, blanket, blanche, blast",False,True,2,0.18420000560581684
+Autocomplete,Trie Search,act,actives,"action, act, actually, activity, activities",False,False,0,0.09869993664324284
+Autocomplete,Trie Search,adj,adjustments,"adjusted, adjustment, adjustments, adjust, adjoining",False,True,3,0.0654000323265791
+Autocomplete,Trie Search,ref,referring,"reference, refused, referred, reflected, reflection",False,False,0,0.19890000112354755
+Autocomplete,Trie Search,cof,coffin,"coffee, coffin, coffeepot, cofactors, coffeecup",False,True,2,0.020399922505021095
+Autocomplete,Trie Search,nic,nickel,"nice, nick, nicolas, nickname, nicely",False,False,0,0.06079999729990959
+Autocomplete,Trie Search,moc,mocking,"mock, mocking, mocked, moccasins, mockery",False,True,2,0.01800013706088066
+Autocomplete,Trie Search,cry,crying,"cry, crystal, crying, crystals, crystalline",False,True,3,0.04630000330507755
+Autocomplete,Trie Search,tur,turning,"turned, turn, turning, turns, turnpike",False,True,3,0.10689999908208847
+Autocomplete,Trie Search,tri,tribal,"tried, trial, trip, trials, trips",False,False,0,0.2607000060379505
+Autocomplete,Trie Search,ele,elephants,"elements, election, electric, electronic, element",False,False,0,0.18880004063248634
+Autocomplete,Trie Search,ven,venetian,"venture, venus, vengeance, vent, venice",False,False,0,0.09159999899566174
+Autocomplete,Trie Search,per,perpetual,"per, perhaps, period, personal, person",False,False,0,0.6081999745219946
+Autocomplete,Trie Search,mea,measured,"means, mean, meaning, meant, measure",False,False,0,0.0909001100808382
+Autocomplete,Trie Search,par,parkway,"part, party, particular, particularly, parts",False,False,0,0.5483999848365784
+Autocomplete,Trie Search,ver,verse,"very, version, verse, verbal, vermont",False,True,3,0.1860000193119049
+Autocomplete,Trie Search,tou,touchdown,"touch, touched, tour, tough, tournament",False,False,0,0.06889994256198406
+Autocomplete,Trie Search,mar,marvel,"market, march, married, marriage, mary",False,False,0,0.8866998832672834
+Autocomplete,Trie Search,lev,leveling,"level, levels, lever, leveling, leveled",False,True,4,0.05519995465874672
+Autocomplete,Trie Search,ita,italians,"italian, italy, italians, italics, italo",False,True,3,0.021300045773386955
+Autocomplete,Trie Search,com,complaint,"come, company, community, common, complete",False,False,0,0.8994000963866711
+Autocomplete,Trie Search,spe,spear,"special, specific, speak, spent, speed",False,False,0,0.2506000455468893
+Autocomplete,Trie Search,app,applaud,"appeared, apparently, approach, appear, applied",False,False,0,0.28520007617771626
+Autocomplete,Trie Search,pre,prescribed,"president, present, pressure, press, pretty",False,False,0,2.0038001239299774
+Autocomplete,Trie Search,cha,charges,"change, chance, changes, charge, character",False,False,0,0.7627001032233238
+Autocomplete,Trie Search,mov,moving,"moved, move, movement, moving, movements",False,True,4,0.07429998368024826
+Autocomplete,Trie Search,tra,train,"training, trade, tradition, train, traditional",False,True,4,0.8251001127064228
+Autocomplete,Trie Search,veg,vegetable,"vegetables, vegetable, vegas, vegetation, vegetarian",False,True,2,0.033899908885359764
+Autocomplete,Trie Search,evi,evils,"evidence, evil, evident, evidently, evidenced",False,False,0,0.0420999713242054
+Autocomplete,Trie Search,sch,schools,"school, schools, scheduled, schedule, scholarship",False,True,2,0.40580006316304207
+Autocomplete,Trie Search,hap,happily,"happened, happy, happen, happens, happening",False,False,0,0.05959998816251755
+Autocomplete,Trie Search,dis,disappear,"district, distance, discussion, distribution, discovered",False,False,0,2.256600186228752
+Autocomplete,Trie Search,isl,islands,"island, islands, island's, islanders, isle",False,True,2,0.14050002209842205
+Autocomplete,Trie Search,fau,faulkner,"faulkner, fault, faulkner's, faulty, faults",True,True,1,0.06849993951618671
+Autocomplete,Trie Search,dra,drawer,"drawn, dramatic, draw, drama, drawing",False,False,0,0.23459992371499538
+Autocomplete,Trie Search,kno,knocked,"know, known, knowledge, knows, knowing",False,False,0,0.08679996244609356
+Autocomplete,Trie Search,blo,bloomed,"blood, block, blocks, blow, blonde",False,False,0,0.19659986719489098
+Autocomplete,Trie Search,com,common,"come, company, community, common, complete",False,True,4,1.4984000008553267
+Autocomplete,Trie Search,con,conflicts,"control, conditions, congress, considered, concerned",False,False,0,2.0846000406891108
+Autocomplete,Trie Search,cur,curse,"current, curious, curve, currently, cure",False,False,0,0.16229995526373386
+Autocomplete,Trie Search,bug,buggy,"bugs, buggy, bug, bugging, bugged",False,True,2,0.029300106689333916
+Autocomplete,Trie Search,ern,ernie,"ernie, ernest, ernst, ernie's",True,True,1,0.020900042727589607
+Autocomplete,Trie Search,tou,touched,"touch, touched, tour, tough, tournament",False,True,2,0.07469998672604561
+Autocomplete,Trie Search,chr,christmas,"christian, christ, christianity, christmas, christ's",False,True,4,0.12620002962648869
+Autocomplete,Trie Search,ext,extremes,"extent, extreme, extended, extra, extremely",False,False,0,0.20430004224181175
+Autocomplete,Trie Search,per,permit,"per, perhaps, period, personal, person",False,False,0,0.6910997908562422
+Autocomplete,Trie Search,epo,epoch,"epoch, epoxy",True,True,1,0.01800013706088066
+Autocomplete,Trie Search,pos,possessed,"possible, position, post, positive, possibility",False,False,0,0.1634999644011259
+Autocomplete,Trie Search,inq,inquire,"inquiries, inquiry, inquired, inquire, inquest",False,True,4,0.02719997428357601
+Autocomplete,Trie Search,com,commit,"come, company, community, common, complete",False,False,0,2.7377998922020197
+Autocomplete,Trie Search,com,compliance,"come, company, community, common, complete",False,False,0,1.3985999394208193
+Autocomplete,Trie Search,hea,headlights,"head, heard, heart, hear, heavy",False,False,0,0.5322000943124294
+Autocomplete,Trie Search,uni,unions,"united, university, union, unit, units",False,False,0,0.4165999125689268
+Autocomplete,Trie Search,str,strive,"street, strong, strength, straight, stress",False,False,0,0.645000021904707
+Autocomplete,Trie Search,par,partner,"part, party, particular, particularly, parts",False,False,0,0.6083999760448933
+Autocomplete,Trie Search,ski,skimmed,"skin, skill, skills, skilled, skirt",False,False,0,0.12689991854131222
+Autocomplete,Trie Search,for,forgotten,"for, form, force, forces, foreign",False,False,0,0.516700092703104
+Autocomplete,Trie Search,pow,powder,"power, powers, powerful, powder, powell",False,True,4,0.04360009916126728
+Autocomplete,Trie Search,dep,deposits,"department, depth, depends, depend, dependent",False,False,0,0.17250003293156624
+Autocomplete,Trie Search,dep,depths,"department, depth, depends, depend, dependent",False,False,0,0.11330004781484604
+Autocomplete,Trie Search,chu,church,"church, churches, chuck, churchill, chuckled",True,True,1,0.06769993342459202
+Autocomplete,Trie Search,tic,tickets,"ticket, tickets, ticonderoga, tick, ticked",False,True,2,0.029199989512562752
+Autocomplete,Trie Search,gau,gaudy,"gauge, gaudy, gaunt, gaulle, gauer",False,True,2,0.04360009916126728
+Autocomplete,Trie Search,tru,trusted,"true, truth, trust, truck, truly",False,False,0,0.12019998393952847
+Autocomplete,Trie Search,cat,catalogue,"cattle, catholic, catch, catholics, categories",False,False,0,0.1962999813258648
+Autocomplete,Trie Search,all,allies,"all, allowed, allow, allotment, allowing",False,False,0,0.16900012269616127
+Autocomplete,Trie Search,pre,predicting,"president, present, pressure, press, pretty",False,False,0,1.0323000606149435
+Autocomplete,Trie Search,pla,placement,"place, plan, play, plane, planning",False,False,0,0.2972001675516367
+Autocomplete,Trie Search,rol,roles,"role, rolled, roles, roll, rolling",False,True,3,0.04339986480772495
+Autocomplete,Trie Search,cla,class,"class, clay, claim, classes, claims",True,True,1,0.27309986762702465
+Autocomplete,Trie Search,per,perverse,"per, perhaps, period, personal, person",False,False,0,1.0110000148415565
+Autocomplete,Trie Search,dev,deviation,"development, developed, develop, device, developing",False,False,0,0.1666999887675047
+Autocomplete,Trie Search,hon,honeymoon,"honor, honest, honey, honored, honors",False,False,0,0.11540018022060394
+Autocomplete,Trie Search,vio,viola,"violence, violent, violation, violently, viola",False,True,5,0.054999953135848045
+Autocomplete,Trie Search,obs,obscure,"observed, observations, observation, observe, observers",False,False,0,0.15050009824335575
+Autocomplete,Trie Search,aut,autocollimator,"authority, automobile, author, automatic, authorities",False,False,0,0.26999996043741703
+Autocomplete,Trie Search,enz,enzymatic,"enzymes, enzyme, enzymatic, enzo",False,True,3,0.02210005186498165
+Autocomplete,Trie Search,spa,spans,"space, spanish, spare, span, spark",False,False,0,0.24809991009533405
+Autocomplete,Trie Search,eve,everything,"even, every, ever, everything, evening",False,True,4,0.1610000617802143
+Autocomplete,Trie Search,cle,clerical,"clear, clearly, clean, cleaning, clerk",False,False,0,0.2164000179618597
+Autocomplete,Trie Search,yug,yugoslav,"yugoslav, yugoslavia",True,True,1,0.11360016651451588
+Autocomplete,Trie Search,ley,leyte,"leyte, leyden",True,True,1,0.01640012487769127
+Autocomplete,Trie Search,bis,bishops,"bishop, bishops, biscuits, bisque, biscayne",False,True,2,0.06809993647038937
+Autocomplete,Trie Search,min,minors,"mind, minutes, minimum, minute, mine",False,False,0,0.30530011281371117
+Autocomplete,Trie Search,est,establishment,"established, estimated, establish, establishment, estate",False,True,4,0.10399986058473587
+Autocomplete,Trie Search,for,fortunately,"for, form, force, forces, foreign",False,False,0,0.6373999640345573
+Autocomplete,Trie Search,gen,generations,"general, generally, generation, genuine, gently",False,False,0,0.19660010002553463
+Autocomplete,Trie Search,sup,supreme,"support, supply, suppose, supposed, supported",False,False,0,0.36349985748529434
+Autocomplete,Trie Search,con,conversions,"control, conditions, congress, considered, concerned",False,False,0,2.6533000636845827
+Autocomplete,Trie Search,enf,enforcing,"enforced, enforcement, enforce, enforcing, enforceable",False,True,4,0.031400006264448166
+Autocomplete,Trie Search,unh,unhappily,"unhappy, unhappily, unhappiness, unheard, unhealthy",False,True,2,0.05170004442334175
+Autocomplete,Trie Search,str,stricken,"street, strong, strength, straight, stress",False,False,0,0.4727998748421669
+Autocomplete,Trie Search,neu,neutrophils,"neutral, neurotic, neutralist, neurosis, neutralism",False,False,0,0.1314000692218542
+Autocomplete,Trie Search,str,stranded,"street, strong, strength, straight, stress",False,False,0,0.39739999920129776
+Autocomplete,Trie Search,for,fortified,"for, form, force, forces, foreign",False,False,0,0.4790998063981533
+Autocomplete,Trie Search,now,nowadays,"now, nowhere, nowadays, nowacki",False,True,3,0.014800112694501877
+Autocomplete,Trie Search,dru,drunk,"drunk, drugs, drug, drums, drum",True,True,1,0.06839982233941555
+Autocomplete,Trie Search,com,commitments,"come, company, community, common, complete",False,False,0,1.4903999399393797
+Autocomplete,Trie Search,fol,follows,"following, followed, follow, follows, folk",False,True,4,0.09869993664324284
+Autocomplete,Trie Search,per,percentage,"per, perhaps, period, personal, person",False,False,0,0.6641000509262085
+Autocomplete,Trie Search,lou,louis,"louis, louisiana, loud, loudly, lou",True,True,1,0.10059983469545841
+Autocomplete,Trie Search,sha,shake,"shall, share, shape, sharp, shares",False,False,0,0.32570003531873226
+Autocomplete,Trie Search,com,committees,"come, company, community, common, complete",False,False,0,0.9796000085771084
+Autocomplete,Trie Search,fid,fidel,"fidelity, fidel, fiddle, fiddles, fiddlesticks",False,True,2,0.02240017056465149
+Autocomplete,Trie Search,tul,tulip,"tulip, tultul, tularemia, tulips, tulane",True,True,1,0.02510007470846176
+Autocomplete,Trie Search,flo,flour,"floor, flow, flowers, flower, flood",False,False,0,0.1781000755727291
+Autocomplete,Trie Search,sop,sophia,"sophisticated, sophistication, sophia, soprano, sophomore",False,True,3,0.043899985030293465
+Autocomplete,Trie Search,imp,impulses,"important, importance, impossible, impact, improved",False,False,0,0.4968999419361353
+Autocomplete,Trie Search,def,define,"defense, defined, definition, definite, defeat",False,False,0,0.16409996896982193
+Autocomplete,Trie Search,det,detecting,"determined, determine, detail, details, detailed",False,False,0,0.1409000251442194
+Autocomplete,Trie Search,sar,sarah,"sarah, sargent, sara, sarah's, saratoga",True,True,1,0.07539987564086914
+Autocomplete,Trie Search,wid,widely,"wide, widely, widespread, widow, wider",False,True,2,0.03820005804300308
+Autocomplete,Trie Search,mat,matches,"matter, material, materials, matters, match",False,False,0,0.17230003140866756
+Autocomplete,Trie Search,hin,hints,"hino, hints, hint, hinted, hinges",False,True,2,0.06620003841817379
+Autocomplete,Trie Search,gon,gonna,"gone, gonna, gonzales, gontran, gonzalez",False,True,2,0.01610000617802143
+Autocomplete,Trie Search,mon,montgomery,"money, months, month, monday, monthly",False,False,0,0.29619992710649967
+Autocomplete,Trie Search,bat,battery,"battle, bath, battery, bat, bathroom",False,True,3,0.11109979823231697
+Autocomplete,Trie Search,gre,greenwich,"great, greater, green, greatest, greek",False,False,0,0.20870007574558258
+Autocomplete,Trie Search,res,residential,"result, research, rest, results, respect",False,False,0,0.45050005428493023
+Autocomplete,Trie Search,eco,economists,"economic, economy, economical, economics, economically",False,False,0,0.030099879950284958
+Autocomplete,Trie Search,pan,panting,"panels, panel, panic, pan, pansies",False,False,0,0.13360008597373962
+Autocomplete,Trie Search,seg,segregated,"segregated, segment, segments, segregation, segovia",True,True,1,0.03160000778734684
+Autocomplete,Trie Search,cou,councils,"could, course, country, court, couldn't",False,False,0,0.2703999634832144
+Autocomplete,Trie Search,lan,language,"land, language, languages, lane, landing",False,True,2,0.12250011786818504
+Autocomplete,Trie Search,att,attorney,"attention, attack, attitude, attempt, attorney",False,True,5,0.14670006930828094
+Autocomplete,Trie Search,vol,volunteered,"volume, volumes, volunteers, voluntary, voltage",False,False,0,0.09999983012676239
+Autocomplete,Trie Search,roy,royalty,"royal, roy, royalty, royce, royalties",False,True,3,0.04520011134445667
+Autocomplete,Trie Search,con,connections,"control, conditions, congress, considered, concerned",False,False,0,6.887699943035841
+Autocomplete,Trie Search,tru,truth,"true, truth, trust, truck, truly",False,True,2,0.1558999065309763
+Autocomplete,Trie Search,ign,ignorance,"ignored, ignore, ignorance, ignorant, ignition",False,True,3,0.0396000687032938
+Autocomplete,Trie Search,pit,pitching,"pittsburgh, pitch, pitcher, pit, pitched",False,False,0,0.07580011151731014
+Autocomplete,Trie Search,pat,patents,"pattern, patient, patterns, path, patent",False,False,0,0.1775999553501606
+Autocomplete,Trie Search,app,appeal,"appeared, apparently, approach, appear, applied",False,False,0,0.25809998624026775
+Autocomplete,Trie Search,alb,albumin,"albert, albany, albumin, album, albania",False,True,3,0.03220001235604286
+Autocomplete,Trie Search,bus,businesses,"business, busy, bus, businesses, businessmen",False,True,4,0.05879998207092285
+Autocomplete,Trie Search,abd,abdomen,"abdomen, abdominal, abdallah, abdominis, abduction",True,True,1,0.01619989052414894
+Autocomplete,Trie Search,des,desperate,"described, design, designed, despite, desire",False,False,0,0.20740018226206303
+Autocomplete,Trie Search,sta,statements,"state, states, started, stage, start",False,False,0,0.47040008939802647
+Autocomplete,Trie Search,tan,tangled,"tangent, tangible, tanks, tank, tan",False,False,0,0.0638000201433897
+Autocomplete,Trie Search,joi,joints,"join, joined, joint, joining, joints",False,True,5,0.01700012944638729
+Autocomplete,Trie Search,pol,polish,"political, policy, police, politics, policies",False,False,0,0.23459992371499538
+Autocomplete,Trie Search,hop,hopeful,"hope, hoped, hopes, hoping, hopeless",False,False,0,0.04160008393228054
+Autocomplete,Trie Search,pas,passion,"past, passed, pass, passing, passage",False,False,0,0.10520010255277157
+Autocomplete,Trie Search,man,manuscript,"man, many, man's, manner, management",False,False,0,0.274099875241518
+Autocomplete,Trie Search,fil,filled,"filled, film, file, fill, filling",True,True,1,0.07579987868666649
+Autocomplete,Trie Search,pet,peterson,"peter, petitioner, pete, petition, peter's",False,False,0,0.08409982547163963
+Autocomplete,Trie Search,boo,booking,"book, books, boots, boost, boot",False,False,0,0.11679995805025101
+Autocomplete,Trie Search,bew,bewildered,"bewildered, beware, bewilderment, bewitched, bewail",True,True,1,0.034899916499853134
+Autocomplete,Trie Search,sep,septa,"separate, september, separated, sept, separation",False,False,0,0.05419994704425335
+Autocomplete,Trie Search,ere,erection,"erected, erect, erection, erecting, ere",False,True,3,0.013599870726466179
+Autocomplete,Trie Search,ken,kentucky,"kennedy, kennedy's, kent, kentucky, ken",False,True,4,0.046900007873773575
+Autocomplete,Trie Search,ded,deductible,"dedicated, dedication, deduct, deduction, deductions",False,False,0,0.04469999112188816
+Autocomplete,Trie Search,wag,wages,"wage, wagon, wages, wagner, wagons",False,True,3,0.02840021625161171
+Autocomplete,Trie Search,gro,growth,"group, ground, growth, groups, growing",False,True,3,0.15569990500807762
+Autocomplete,Trie Search,ant,antiseptic,"anti, anticipated, anticipation, anthony, antenna",False,False,0,0.2364001702517271
+Autocomplete,Trie Search,imm,immense,"immediately, immediate, immortality, immense, immigrants",False,True,4,0.11999998241662979
+Autocomplete,Trie Search,und,understanding,"under, understand, understanding, understood, undoubtedly",False,True,3,0.413399888202548
+Autocomplete,Trie Search,orb,orbits,"orbit, orbits, orbiting, orbital, orb",False,True,2,0.013200100511312485
+Autocomplete,Trie Search,wat,water,"water, watch, watched, watching, watson",True,True,1,0.12129987590014935
+Autocomplete,Trie Search,cle,clerfayt,"clear, clearly, clean, cleaning, clerk",False,False,0,0.11949986219406128
+Autocomplete,Trie Search,bea,beardens,"beautiful, beauty, beat, beach, bear",False,False,0,0.1683998852968216
+Autocomplete,Trie Search,cou,counted,"could, course, country, court, couldn't",False,False,0,0.3076998982578516
+Autocomplete,Trie Search,can,candidates,"can, cannot, can't, candidates, candidate",False,True,4,0.23460015654563904
+Autocomplete,Trie Search,hin,hinted,"hino, hints, hint, hinted, hinges",False,True,4,0.08210004307329655
+Autocomplete,Trie Search,tri,triumphantly,"tried, trial, trip, trials, trips",False,False,0,0.623099971562624
+Autocomplete,Trie Search,res,responsible,"result, research, rest, results, respect",False,False,0,0.6834000814706087
+Autocomplete,Trie Search,pur,purchases,"purpose, purposes, pure, purchase, purely",False,False,0,0.1813999842852354
+Autocomplete,Trie Search,app,applies,"appeared, apparently, approach, appear, applied",False,False,0,0.3787002060562372
+Autocomplete,Trie Search,wil,wildlife,"will, william, willing, wilson, wild",False,False,0,0.17950008623301983
+Autocomplete,Trie Search,equ,equation,"equipment, equal, equally, equivalent, equipped",False,False,0,0.09610014967620373
+Autocomplete,Trie Search,tom,tomorrow,"tom, tomorrow, tommy, tomb, tomato",False,True,2,0.050999922677874565
+Autocomplete,Trie Search,enh,enhance,"enhance, enhanced, enhancing, enhances",True,True,1,0.013899989426136017
+Autocomplete,Trie Search,see,seems,"see, seemed, seen, seems, seem",False,True,4,0.1091999001801014
+Autocomplete,Trie Search,dis,disability,"district, distance, discussion, distribution, discovered",False,False,0,7.535799872130156
+Autocomplete,Trie Search,dim,diminished,"dimensions, dimensional, dim, dimension, dimly",False,False,0,0.08479994721710682
+Autocomplete,Trie Search,som,sometimes,"some, something, sometimes, somewhat, someone",False,True,3,0.08830009028315544
+Autocomplete,Trie Search,dif,differential,"different, difficult, difference, differences, difficulty",False,False,0,0.09139999747276306
+Autocomplete,Trie Search,voy,voyage,"voyage, voyageurs, voyager, voyages",True,True,1,0.020399922505021095
+Autocomplete,Trie Search,oli,oliver,"olive, oliver, olivetti, oliver's, olim",False,True,2,0.03200001083314419
+Autocomplete,Trie Search,und,understand,"under, understand, understanding, understood, undoubtedly",False,True,2,0.5709000397473574
+Autocomplete,Trie Search,kno,knowing,"know, known, knowledge, knows, knowing",False,True,5,0.07429998368024826
+Autocomplete,Trie Search,out,outcome,"out, outside, output, outstanding, outlook",False,False,0,0.358800170943141
+Autocomplete,Trie Search,arc,architects,"arc, architect, arch, archaeology, arched",False,False,0,0.10700011625885963
+Autocomplete,Trie Search,sta,starvation,"state, states, started, stage, start",False,False,0,0.8527999743819237
+Autocomplete,Trie Search,sig,sights,"sign, sight, significant, signs, signal",False,False,0,0.20469981245696545
+Autocomplete,Trie Search,beh,behaved,"behind, behavior, behalf, behave, behaved",False,True,5,0.0654999166727066
+Autocomplete,Trie Search,ele,elections,"elements, election, electric, electronic, element",False,False,0,0.24540000595152378
+Autocomplete,Trie Search,kno,knowledge,"know, known, knowledge, knows, knowing",False,True,3,0.10609999299049377
+Autocomplete,Trie Search,wan,wandered,"want, wanted, wants, wanting, wander",False,False,0,0.08270004764199257
+Autocomplete,Trie Search,sch,scholarship,"school, schools, scheduled, schedule, scholarship",False,True,5,0.4654000513255596
+Autocomplete,Trie Search,hum,humor,"human, humor, humanity, humble, humorous",False,True,2,0.13859989121556282
+Autocomplete,Trie Search,oth,othon,"other, others, otherwise, other's, othon",False,True,5,0.032400013878941536
+Autocomplete,Trie Search,wor,workers,"world, work, word, words, working",False,False,0,0.21219998598098755
+Autocorrect,Levenshtein,recieve,receive,"relieve, relieved, believe, receive, reprieve",False,True,4,22.217599907889962
+Autocorrect,Levenshtein,teh,the,"ten, ter, leh, tee, th",False,False,0,6.606400012969971
+Autocorrect,Levenshtein,freind,friend,"ffreind, find, freed, reins, friend",False,True,5,7.7986998949199915
+Autocorrect,Levenshtein,langauge,language,"language, bandage, luggage, engage, landau",True,True,1,14.248799998313189
+Autocorrect,Levenshtein,beleive,believe,"believe, receive, relive, beehive, deceive",True,True,1,10.355599923059344
+Autocorrect,Levenshtein,studnet,student,"studied, studded, studies, student, stunned",False,True,4,9.204800007864833
+Autocorrect,Levenshtein,informaton,information,"information, formation, informal, reformation, informational",True,True,1,10.225800098851323
+Autocorrect,Levenshtein,compoter,computer,"compote, composer, computer, compose, composed",False,True,3,7.773500168696046
+Autocorrect,Levenshtein,lettter,letter,"letter, better, lester, leather, letters",True,True,1,10.861300164833665
+Autocorrect,Levenshtein,goverment,government,"government, movement, governments, movements, coherent",True,True,1,11.69590000063181
+Autocorrect,Levenshtein,becuase,because,"because, became, case, refuse, chase",True,True,1,8.972999872639775
+Autocorrect,Levenshtein,diffrent,different,"different, deferent, ziffren, diffring, difference",True,True,1,8.928499883040786
+Autocorrect,Levenshtein,importent,important,"important, impotent, imported, importing, impotence",True,True,1,8.97870003245771
+Autocorrect,Levenshtein,famliy,family,"family, faulty, farley, families, early",True,True,1,9.772300021722913
+Autocorrect,Levenshtein,peopel,people,"propel, people, peoples, proper, repel",False,True,2,7.660300005227327
+Autocorrect,Levenshtein,probem,problem,"problem, probe, probed, probes, prove",True,True,1,7.678699912503362
+Autocorrect,Levenshtein,schoool,school,"school, schools, shovel, shoot, shook",True,True,1,9.385700104758143
+Autocorrect,Levenshtein,writting,writing,"writing, writhing, waiting, drifting, written",True,True,1,9.264900116249919
+Autocorrect,Levenshtein,sucess,success,"sucess, success, guess, access, excess",False,True,2,8.358699968084693
+Autocorrect,Levenshtein,knowlege,knowledge,"knowledge, college, knowing, nowhere, acknowledge",True,True,1,8.986399974673986
+Autocorrect,Levenshtein,buisness,business,"business, briskness, busyness, baldness, bushes",True,True,1,9.015900082886219
+Autocorrect,Levenshtein,beautifull,beautiful,"beautifully, beautiful, beautify, dutifully, beatific",False,True,2,8.151300018653274
+Autocorrect,Levenshtein,exampel,example,"examples, example, expel, enamel, examine",False,True,2,8.663900196552277
+Autocorrect,Levenshtein,happend,happened,"happened, happen, happens, tapped, rapped",True,True,1,8.669300004839897
+Autocorrect,Levenshtein,togther,together,"together, other, mother, bother, toter",True,True,1,9.337600087746978
+Autocorrect,Levenshtein,anothr,another,"another, not, both, north, other",True,True,1,11.058999923989177
+Autocorrect,Levenshtein,sentnce,sentence,"sentence, sentences, penance, sentenced, fence",True,True,1,9.099000133574009
+Autocorrect,Levenshtein,qustion,question,"question, questions, austin, bastion, fusion",True,True,1,8.354400051757693
+Autocorrect,Levenshtein,answr,answer,"answer, anger, ansuh, anew, answers",True,True,1,9.993499843403697
+Autocorrect,Levenshtein,developmnt,development,"development, developing, developments, develop, developed",True,True,1,7.739499909803271
+Autocorrect,Damerau-Levenshtein,recieve,receive,"receive, relieve, relieved, received, believe",True,True,1,40.54549988359213
+Autocorrect,Damerau-Levenshtein,teh,the,"the, ten, ter, leh, tee",True,True,1,7.581900106742978
+Autocorrect,Damerau-Levenshtein,freind,friend,"friend, ffreind, find, freed, reins",True,True,1,35.81769997254014
+Autocorrect,Damerau-Levenshtein,langauge,language,"language, languages, bandage, luggage, engage",True,True,1,63.10020014643669
+Autocorrect,Damerau-Levenshtein,beleive,believe,"believe, believed, receive, believes, relive",True,True,1,49.20700006186962
+Autocorrect,Damerau-Levenshtein,studnet,student,"student, studied, studded, students, studies",True,True,1,43.25710004195571
+Autocorrect,Damerau-Levenshtein,informaton,information,"information, informant, formation, informal, reformation",True,True,1,60.137500055134296
+Autocorrect,Damerau-Levenshtein,compoter,computer,"compote, composer, computer, compose, comport",False,True,3,46.97689996100962
+Autocorrect,Damerau-Levenshtein,lettter,letter,"letter, better, lester, leather, letters",True,True,1,51.54830007813871
+Autocorrect,Damerau-Levenshtein,goverment,government,"government, movement, governments, movements, coherent",True,True,1,66.65829988196492
+Autocorrect,Damerau-Levenshtein,becuase,because,"because, became, case, refuse, chase",True,True,1,49.548800103366375
+Autocorrect,Damerau-Levenshtein,diffrent,different,"different, deferent, ziffren, diffring, difference",True,True,1,63.50450008176267
+Autocorrect,Damerau-Levenshtein,importent,important,"important, impotent, imported, importing, impotence",True,True,1,64.81539993546903
+Autocorrect,Damerau-Levenshtein,famliy,family,"family, faulty, farley, families, early",True,True,1,50.640600034967065
+Autocorrect,Damerau-Levenshtein,peopel,people,"people, propel, peoples, proper, repel",True,True,1,37.7749998588115
+Autocorrect,Damerau-Levenshtein,probem,problem,"problem, probe, probed, probes, prove",True,True,1,33.768000081181526
+Autocorrect,Damerau-Levenshtein,schoool,school,"school, schools, shovel, shoot, shook",True,True,1,57.922299951314926
+Autocorrect,Damerau-Levenshtein,writting,writing,"writing, writhing, waiting, drifting, written",True,True,1,43.94369991496205
+Autocorrect,Damerau-Levenshtein,sucess,success,"sucess, success, guess, access, excess",False,True,2,40.1396001689136
+Autocorrect,Damerau-Levenshtein,knowlege,knowledge,"knowledge, college, knowing, nowhere, acknowledge",True,True,1,80.21799987182021
+Autocorrect,Damerau-Levenshtein,buisness,business,"business, briskness, busyness, baldness, bushes",True,True,1,72.80650013126433
+Autocorrect,Damerau-Levenshtein,beautifull,beautiful,"beautifully, beautiful, beautify, dutifully, beatific",False,True,2,88.69680017232895
+Autocorrect,Damerau-Levenshtein,exampel,example,"example, examples, expel, enamel, trample",True,True,1,57.55800008773804
+Autocorrect,Damerau-Levenshtein,happend,happened,"happened, happen, happens, tapped, rapped",True,True,1,47.52090014517307
+Autocorrect,Damerau-Levenshtein,togther,together,"together, other, mother, bother, toter",True,True,1,58.97539993748069
+Autocorrect,Damerau-Levenshtein,anothr,another,"another, not, both, north, other",True,True,1,50.28719990514219
+Autocorrect,Damerau-Levenshtein,sentnce,sentence,"sentence, sentences, penance, sentenced, fence",True,True,1,61.586800031363964
+Autocorrect,Damerau-Levenshtein,qustion,question,"question, questions, austin, bastion, fusion",True,True,1,46.89559992402792
+Autocorrect,Damerau-Levenshtein,answr,answer,"answer, anger, ansuh, anew, answers",True,True,1,37.0145000051707
+Autocorrect,Damerau-Levenshtein,developmnt,development,"development, developing, developments, develop, developed",True,True,1,68.28229990787804
+Autocorrect,RapidFuzz Similarity,recieve,receive,"receive, relieve, receave, relieved, received",True,True,1,14.801800018176436
+Autocorrect,RapidFuzz Similarity,teh,the,"tech, th, eh, teach, teeth",False,False,0,7.367299869656563
+Autocorrect,RapidFuzz Similarity,freind,friend,"ffreind, friend, reined, remind, freida",False,True,2,9.215200087055564
+Autocorrect,RapidFuzz Similarity,langauge,language,"language, languages, gauge, lange, league",True,True,1,15.596299897879362
+Autocorrect,RapidFuzz Similarity,beleive,believe,"believe, beehive, believed, believes, believer",True,True,1,9.309899993240833
+Autocorrect,RapidFuzz Similarity,studnet,student,"student, stunt, students, sunset, stunts",True,True,1,13.844900066033006
+Autocorrect,RapidFuzz Similarity,informaton,information,"information, informational, formation, informant, misinformation",True,True,1,10.473400121554732
+Autocorrect,RapidFuzz Similarity,compoter,computer,"compote, composer, computer, composite, composers",False,True,3,10.677400045096874
+Autocorrect,RapidFuzz Similarity,lettter,letter,"letter, letters, etter, lettered, better",True,True,1,10.060299886390567
+Autocorrect,RapidFuzz Similarity,goverment,government,"government, governments, governmental, government's, gouvernement",True,True,1,10.448799934238195
+Autocorrect,RapidFuzz Similarity,becuase,because,"because, became, excuse, briefcase, case",True,True,1,8.899200009182096
+Autocorrect,RapidFuzz Similarity,diffrent,different,"different, indifferent, differently, ziffren, differential",True,True,1,9.474500082433224
+Autocorrect,RapidFuzz Similarity,importent,important,"impotent, important, imported, portents, import",False,True,2,8.413700154051185
+Autocorrect,RapidFuzz Similarity,famliy,family,"family, amplify, falsity, falsify, familiarly",True,True,1,8.74740001745522
+Autocorrect,RapidFuzz Similarity,peopel,people,"people, propel, pope, peel, peoples",True,True,1,9.725300129503012
+Autocorrect,RapidFuzz Similarity,probem,problem,"problem, probe, problems, probed, probes",True,True,1,9.697000030428171
+Autocorrect,RapidFuzz Similarity,schoool,school,"school, schools, school's, schooled, schooling",True,True,1,12.615700019523501
+Autocorrect,RapidFuzz Similarity,writting,writing,"writing, writhing, writings, unwitting, rewriting",True,True,1,9.134700056165457
+Autocorrect,RapidFuzz Similarity,sucess,success,"sucess, success, sauces, successor, successes",False,True,2,8.850299986079335
+Autocorrect,RapidFuzz Similarity,knowlege,knowledge,"knowledge, acknowledge, acknowledges, acknowledged, knowledgeable",True,True,1,9.142899885773659
+Autocorrect,RapidFuzz Similarity,buisness,business,"business, busyness, briskness, bruises, businesses",True,True,1,9.973200038075447
+Autocorrect,RapidFuzz Similarity,beautifull,beautiful,"beautifully, beautiful, beautify, dutifully, boastfully",False,True,2,9.037100011482835
+Autocorrect,RapidFuzz Similarity,exampel,example,"example, expel, examples, enamel, hempel",True,True,1,9.831300005316734
+Autocorrect,RapidFuzz Similarity,happend,happened,"happened, happen, happens, appendix, appended",True,True,1,10.2764000184834
+Autocorrect,RapidFuzz Similarity,togther,together,"together, tougher, other, toter, altogether",True,True,1,8.814900182187557
+Autocorrect,RapidFuzz Similarity,anothr,another,"another, another's, panther, north, other",True,True,1,9.78139997459948
+Autocorrect,RapidFuzz Similarity,sentnce,sentence,"sentence, sentences, sentenced, entrance, sentinel",True,True,1,9.683799929916859
+Autocorrect,RapidFuzz Similarity,qustion,question,"question, questions, questioner, questioned, aquisition",True,True,1,8.913900004699826
+Autocorrect,RapidFuzz Similarity,answr,answer,"answer, answers, answered, asw, answering",True,True,1,10.900600114837289
+Autocorrect,RapidFuzz Similarity,developmnt,development,"development, developments, developmental, redevelopment, develop",True,True,1,55.8319000992924
+Autocorrect,Frequency Correction,recieve,receive,"receive, relieve, believe, received, relieved",True,True,1,47.89160005748272
+Autocorrect,Frequency Correction,teh,the,"the, ten, th, tea, tsh",True,True,1,13.126700185239315
+Autocorrect,Frequency Correction,freind,friend,"friend, ffreind, find, friends, trend",True,True,1,43.251399882137775
+Autocorrect,Frequency Correction,langauge,language,"language, languages",True,True,1,53.8221001625061
+Autocorrect,Frequency Correction,beleive,believe,"believe, believed, receive, believes, relieve",True,True,1,46.65219993330538
+Autocorrect,Frequency Correction,studnet,student,"student, students, studies, studied, stunned",True,True,1,44.60530006326735
+Autocorrect,Frequency Correction,informaton,information,"information, informant",True,True,1,35.39580013602972
+Autocorrect,Frequency Correction,compoter,computer,"composer, computer, compote, composed, compete",False,True,2,39.711699821054935
+Autocorrect,Frequency Correction,lettter,letter,"letter, better, latter, letters, leather",True,True,1,37.9058001562953
+Autocorrect,Frequency Correction,goverment,government,"government, movement, governments",True,True,1,38.199400063604116
+Autocorrect,Frequency Correction,becuase,because,"because, became",True,True,1,37.0145000051707
+Autocorrect,Frequency Correction,diffrent,different,"different, deferent, ziffren, diffring",True,True,1,48.66309999488294
+Autocorrect,Frequency Correction,importent,important,"important, impotent, imported, importing",True,True,1,40.76270014047623
+Autocorrect,Frequency Correction,famliy,family,"family, faulty, farley",True,True,1,33.963700057938695
+Autocorrect,Frequency Correction,peopel,people,"people, propel, proper, pope, peoples",True,True,1,35.19830014556646
+Autocorrect,Frequency Correction,probem,problem,"problem, probe, probed, probes, problems",True,True,1,37.464800057932734
+Autocorrect,Frequency Correction,schoool,school,"school, schools",True,True,1,45.26859987527132
+Autocorrect,Frequency Correction,writting,writing,"writing, writhing, written, waiting, sitting",True,True,1,46.9223998952657
+Autocorrect,Frequency Correction,sucess,success,"sucess, success, stress, guess, excess",False,True,2,32.059899996966124
+Autocorrect,Frequency Correction,knowlege,knowledge,knowledge,True,True,1,41.113900020718575
+Autocorrect,Frequency Correction,buisness,business,"business, briskness, busyness",True,True,1,40.480999974533916
+Autocorrect,Frequency Correction,beautifull,beautiful,"beautiful, beautifully",True,True,1,33.75940001569688
+Autocorrect,Frequency Correction,exampel,example,"example, examples, expel, enamel",True,True,1,40.76240002177656
+Autocorrect,Frequency Correction,happend,happened,"happened, happen, happens, tapped, hopped",True,True,1,38.70769985951483
+Autocorrect,Frequency Correction,togther,together,"together, other, mother, bother, tougher",True,True,1,53.14700002782047
+Autocorrect,Frequency Correction,anothr,another,another,True,True,1,51.769700134173036
+Autocorrect,Frequency Correction,sentnce,sentence,"sentence, sentences, sentenced, penance",True,True,1,48.387400107458234
+Autocorrect,Frequency Correction,qustion,question,"question, questions, equation, austin, fusion",True,True,1,40.55789997801185
+Autocorrect,Frequency Correction,answr,answer,"answer, anger, answers, anew, asw",True,True,1,21.888500079512596
+Autocorrect,Frequency Correction,developmnt,development,"development, developing, developments",True,True,1,35.18170001916587
